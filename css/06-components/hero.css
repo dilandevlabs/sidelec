@@ -1,0 +1,76 @@
+.c-hero {
+  position: relative;
+  top: -4.5rem;
+  overflow: hidden;
+  padding-block: calc(var(--space-xl) * 1.45);
+  padding-top: 6.5rem;
+  background-color: var(--color-bg-dark, #121212);
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(10, 15, 25, 0.88) 0%,
+      rgba(10, 15, 25, 0.68) 48%,
+      rgba(10, 15, 25, 0.25) 100%
+    ),
+    url("../../images/kit-panel-solar-montado-poste.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: var(--color-text-light, #ffffff);
+}
+
+.c-hero__badge::before {
+  content: "";
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background-color: var(--color-primary-bright);
+  box-shadow: 0 0 8px color-mix(in srgb, var(--color-primary-bright) 70%, transparent);
+}
+
+.c-hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.9rem;
+  margin-bottom: var(--space-sm);
+  border-radius: 999px;
+  background-color: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  color: var(--color-text-light, #ffffff);
+  transition: border-color var(--transition-base), background-color var(--transition-base), transform var(--transition-base);
+}
+
+.c-hero__badge:hover {
+  border-color: rgba(255, 255, 255, 0.48);
+  background-color: rgba(15, 23, 42, 0.72);
+  transform: translateY(-1px);
+}
+
+.c-hero__title {
+  margin-bottom: var(--space-md);
+  color: var(--color-text-light, #ffffff);
+  font-size: clamp(2.1rem, 4.5vw, 3.5rem);
+  line-height: 1.08;
+  letter-spacing: -0.025em;
+  font-weight: 800;
+}
+
+.c-hero__description {
+  max-width: 58ch;
+  margin-bottom: var(--space-lg);
+  font-size: var(--font-size-lg);
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+.c-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-sm);
+}
